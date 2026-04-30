@@ -1,0 +1,87 @@
+{
+  "pages": [
+    "pages/auth/login",
+    "pages/auth/register",
+    "pages/index/index",
+    "pages/category/category",
+    "pages/recommend/recommend",
+    "pages/dish/detail",
+    "pages/cart/cart",
+    "pages/order/list",
+    "pages/order/confirm",
+    "pages/order/pay-result",
+    "pages/order/detail",
+    "pages/address/list",
+    "pages/address/edit",
+    "pages/user/profile",
+    "pages/user/settings",
+    "pages/user/edit",
+    "pages/user/change-password",
+    "pages/admin/index",
+    "pages/admin/employee/list",
+    "pages/admin/employee/edit",
+    "pages/admin/category/list",
+    "pages/admin/category/edit",
+    "pages/admin/category/dishes",
+    "pages/admin/dish/list",
+    "pages/admin/dish/edit",
+    "pages/admin/setmeal/list",
+    "pages/admin/setmeal/edit",
+    "pages/admin/order/list",
+    "pages/admin/order/detail",
+    "pages/admin/shop/settings",
+    "pages/admin/sort/index",
+    "pages/seller/audit",
+    "pages/shop/detail",
+    "pages/sysadmin/index",
+    "pages/sysadmin/user-audit",
+    "pages/sysadmin/shop-manage",
+    "pages/sysadmin/users",
+    "pages/sysadmin/shops",
+    "pages/sysadmin/goods-audit",
+    "pages/sysadmin/goods-dish-detail",
+    "pages/sysadmin/goods-setmeal-detail",
+    "pages/sysadmin/catalog-audit",
+    "pages/sysadmin/orders",
+    "pages/sysadmin/feedbacks",
+    "pages/sysadmin/feedback-detail",
+    "pages/rider/index",
+    "pages/rider/order-detail"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#FF6B6B",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "static/icons/首页.png",
+        "selectedIconPath": "static/icons/首页 (选中).png"
+      },
+      {
+        "pagePath": "pages/user/profile",
+        "text": "我的",
+        "iconPath": "static/icons/我的.png",
+        "selectedIconPath": "static/icons/我的 (选中).png"
+      }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "用于在校内匹配宿舍楼，仅在校内使用"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation",
+    "chooseLocation"
+  ],
+  "usingComponents": {}
+}

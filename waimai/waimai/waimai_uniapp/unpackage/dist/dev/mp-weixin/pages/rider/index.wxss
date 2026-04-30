@@ -1,0 +1,60 @@
+
+.page.data-v-4997d984 {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding-bottom: 40rpx;
+}
+.bar.data-v-4997d984 {
+  display: flex;
+  background: #fff;
+  padding: 20rpx;
+  gap: 40rpx;
+}
+.bar text.data-v-4997d984 {
+  font-size: 30rpx;
+  color: #888;
+}
+.bar text.on.data-v-4997d984 {
+  color: #ff6b6b;
+  font-weight: 700;
+  border-bottom: 4rpx solid #ff6b6b;
+}
+.list.data-v-4997d984 {
+  padding: 20rpx;
+}
+.card.data-v-4997d984 {
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 24rpx;
+  margin-bottom: 16rpx;
+}
+.no.data-v-4997d984 {
+  font-size: 28rpx;
+  color: #333;
+}
+.amt.data-v-4997d984,
+.meta.data-v-4997d984 {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  color: #666;
+}
+.go.data-v-4997d984 {
+  margin-top: 16rpx;
+  background: linear-gradient(135deg, #ff8a7a, #ff6b6b);
+  color: #fff;
+  font-size: 28rpx;
+}
+.empty.data-v-4997d984 {
+  text-align: center;
+  color: #999;
+  margin-top: 80rpx;
+}
+.tip.data-v-4997d984 {
+  display: block;
+  text-align: center;
+  font-size: 22rpx;
+  color: #aaa;
+  margin-top: 24rpx;
+  padding: 0 24rpx;
+}

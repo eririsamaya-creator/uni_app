@@ -1,0 +1,79 @@
+spring:
+  # 数据库配置
+  datasource:
+    url: jdbc:mysql://localhost:3306/waimai?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: root
+    password: 123456
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  # JPA配置
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+  # Redis配置
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      password:
+      database: 0
+
+  # 文件上传配置
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 100MB
+
+  # 安全配置
+  security:
+    user:
+      name: admin
+      password: admin
+
+# 服务器配置（address 保证局域网内手机可访问，不仅限本机回环）
+# 端口：默认 8080；若提示 Port already in use，可先结束占用进程，或启动前设置环境变量 SERVER_PORT=8081
+server:
+  address: 0.0.0.0
+  port: ${SERVER_PORT:8080}
+  servlet:
+    context-path: /api
+
+# 日志：控制台/文件 UTF-8；控制台格式使用 Spring Boot 默认（IDEA 中彩色级别与 logger 名）
+# 勿设置 logging.pattern.console，否则会覆盖默认 %clr 彩色样式
+logging:
+  charset:
+    console: UTF-8
+    file: UTF-8
+
+# 自定义配置
+waimai:
+  # 高德 Web 服务 Key（逆地理等，仅服务端使用；勿依赖小程序直连 restapi.amap.com）
+  amap:
+    web-key: fe38f49463265ad40e356bf13f64cb37
+  # 待收货订单超过该小时数未确认收货则自动完成（定时任务每 5 分钟执行）
+  order:
+    auto-confirm-receipt-hours: 2
+    delivery-timeout-hours: 1
+  # 文件上传路径
+  upload:
+    path: E:/waimai/waimai/src/main/resources/static/uploads/
+  # JWT配置
+  jwt:
+    secret: waimai_secret_key
+    expiration: 86400
+  # Redis缓存配置
+  redis:
+    key:
+      prefix:
+        dish: "dish:"
+        setmeal: "setmeal:"
+        category: "category:"
+      expire:
+        dish: 3600
+        setmeal: 3600
+        category: 3600

@@ -1,0 +1,51 @@
+
+.page.data-v-a091415c {
+  min-height: 100vh;
+  background: #f5f5f5;
+  padding: 24rpx;
+}
+.state.data-v-a091415c {
+  text-align: center;
+  padding-top: 120rpx;
+  color: #999;
+}
+.card.data-v-a091415c {
+  background: #fff;
+  border-radius: 12rpx;
+  padding: 24rpx;
+}
+.name.data-v-a091415c {
+  font-size: 34rpx;
+  font-weight: 600;
+  color: #333;
+}
+.meta.data-v-a091415c {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  color: #888;
+}
+.desc.data-v-a091415c {
+  display: block;
+  margin-top: 16rpx;
+  font-size: 28rpx;
+  color: #555;
+  line-height: 1.5;
+}
+.img.data-v-a091415c {
+  width: 100%;
+  height: 360rpx;
+  margin-top: 20rpx;
+  border-radius: 8rpx;
+}
+.sec.data-v-a091415c {
+  margin-top: 24rpx;
+  font-size: 26rpx;
+  color: #999;
+}
+.fl.data-v-a091415c {
+  padding: 12rpx 0;
+  font-size: 28rpx;
+  color: #333;
+  border-bottom: 1rpx solid #f0f0f0;
+}

@@ -1,0 +1,431 @@
+2026-04-11 09:55:58 [main] INFO  com.waimai.WaimaiApplication - Starting WaimaiApplication using Java 23.0.1 with PID 127756 (E:\waimai\waimai\target\classes started by a1400 in E:\waimai\waimai)
+2026-04-11 09:55:58 [main] INFO  com.waimai.WaimaiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-11 09:55:59 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-11 09:56:00 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-11 09:56:00 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 361 ms. Found 14 JPA repository interfaces.
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.AddressRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.CategoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.DishFlavorRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.DishRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.EmployeeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.OrderDetailRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.RoleRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SetmealDishRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SetmealRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.ShoppingCartRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.ShopSettingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SortCategoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:56:01 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 20 ms. Found 0 Redis repository interfaces.
+2026-04-11 09:56:02 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-11 09:56:02 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8080"]
+2026-04-11 09:56:02 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-11 09:56:02 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-04-11 09:56:02 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3752 ms
+2026-04-11 09:56:03 [main] INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-11 09:56:03 [main] INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-04-11 09:56:04 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-11 09:56:04 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-11 09:56:05 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1cda75be
+2026-04-11 09:56:05 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-11 09:56:05 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/waimai?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.20
+	Default catalog/schema: waimai/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-11 09:56:08 [main] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-11 09:56:08 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-11 09:56:09 [main] INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-11 09:56:12 [main] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-11 09:56:12 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-11 09:56:14 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-11 09:56:14 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8080"]
+2026-04-11 09:56:14 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2026-04-11 09:56:14 [main] INFO  com.waimai.WaimaiApplication - Started WaimaiApplication in 16.98 seconds (process running for 19.407)
+2026-04-11 09:56:15 [RMI TCP Connection(1)-10.17.37.189] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-11 09:56:15 [RMI TCP Connection(1)-10.17.37.189] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-11 09:56:15 [RMI TCP Connection(1)-10.17.37.189] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 5 ms
+2026-04-11 09:58:55 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-11 09:58:55 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-11 09:58:55 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-11 09:58:55 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-11 09:58:55 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-11 09:59:05 [main] INFO  com.waimai.WaimaiApplication - Starting WaimaiApplication using Java 23.0.1 with PID 128804 (E:\waimai\waimai\target\classes started by a1400 in E:\waimai\waimai)
+2026-04-11 09:59:05 [main] INFO  com.waimai.WaimaiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-11 09:59:05 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 281 ms. Found 14 JPA repository interfaces.
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.AddressRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.CategoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.DishFlavorRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.DishRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.EmployeeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.OrderDetailRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.RoleRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SetmealDishRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SetmealRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.ShoppingCartRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.ShopSettingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SortCategoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 09:59:06 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 21 ms. Found 0 Redis repository interfaces.
+2026-04-11 09:59:08 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-11 09:59:08 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8080"]
+2026-04-11 09:59:08 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-11 09:59:08 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-04-11 09:59:08 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2996 ms
+2026-04-11 09:59:08 [main] INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-11 09:59:08 [main] INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-04-11 09:59:09 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-11 09:59:09 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-11 09:59:09 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@17ea3bc0
+2026-04-11 09:59:09 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-11 09:59:10 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/waimai?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.20
+	Default catalog/schema: waimai/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-11 09:59:12 [main] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-11 09:59:13 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-11 09:59:13 [main] INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-11 09:59:15 [main] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-11 09:59:15 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-11 09:59:17 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-11 09:59:17 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8080"]
+2026-04-11 09:59:17 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2026-04-11 09:59:17 [main] INFO  com.waimai.WaimaiApplication - Started WaimaiApplication in 13.034 seconds (process running for 13.984)
+2026-04-11 09:59:17 [RMI TCP Connection(3)-10.17.37.189] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-11 09:59:17 [RMI TCP Connection(3)-10.17.37.189] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-11 09:59:17 [RMI TCP Connection(3)-10.17.37.189] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 12 ms
+2026-04-11 10:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务...
+2026-04-11 10:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:03:02 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-11 10:03:02 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-11 10:03:02 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-11 10:03:02 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-11 10:03:02 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-11 10:03:06 [main] INFO  com.waimai.WaimaiApplication - Starting WaimaiApplication using Java 23.0.1 with PID 129644 (E:\waimai\waimai\target\classes started by a1400 in E:\waimai\waimai)
+2026-04-11 10:03:06 [main] INFO  com.waimai.WaimaiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-11 10:03:07 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 271 ms. Found 14 JPA repository interfaces.
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.AddressRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.CategoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.DishFlavorRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.DishRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.EmployeeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.OrderDetailRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.RoleRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SetmealDishRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SetmealRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.ShoppingCartRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.ShopSettingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SortCategoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:03:08 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 24 ms. Found 0 Redis repository interfaces.
+2026-04-11 10:03:10 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-11 10:03:10 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8080"]
+2026-04-11 10:03:10 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-11 10:03:10 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-04-11 10:03:10 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3370 ms
+2026-04-11 10:03:10 [main] INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-11 10:03:11 [main] INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-04-11 10:03:11 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-11 10:03:11 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-11 10:03:12 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7a92827f
+2026-04-11 10:03:12 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-11 10:03:12 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/waimai?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.20
+	Default catalog/schema: waimai/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-11 10:03:15 [main] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-11 10:03:15 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-11 10:03:15 [main] INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-11 10:03:18 [main] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-11 10:03:18 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-11 10:03:20 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-11 10:03:20 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8080"]
+2026-04-11 10:03:20 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2026-04-11 10:03:20 [main] INFO  com.waimai.WaimaiApplication - Started WaimaiApplication in 14.623 seconds (process running for 16.135)
+2026-04-11 10:03:21 [RMI TCP Connection(2)-10.66.84.100] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-11 10:03:21 [RMI TCP Connection(2)-10.66.84.100] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-11 10:03:21 [RMI TCP Connection(2)-10.66.84.100] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 4 ms
+2026-04-11 10:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务...
+2026-04-11 10:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务...
+2026-04-11 10:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务...
+2026-04-11 10:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:19:34 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-11 10:19:34 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-11 10:19:34 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-04-11 10:19:34 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-04-11 10:19:34 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-04-11 10:19:42 [main] INFO  com.waimai.WaimaiApplication - Starting WaimaiApplication using Java 23.0.1 with PID 129196 (E:\waimai\waimai\target\classes started by a1400 in E:\waimai\waimai)
+2026-04-11 10:19:42 [main] INFO  com.waimai.WaimaiApplication - No active profile set, falling back to 1 default profile: "default"
+2026-04-11 10:19:43 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 205 ms. Found 14 JPA repository interfaces.
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.AddressRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.CategoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.DishFlavorRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.DishRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.EmployeeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.OrderDetailRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.OrderRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.RoleRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SetmealDishRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SetmealRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.ShoppingCartRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.ShopSettingRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.SortCategoryRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationExtensionSupport - Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.waimai.repository.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-04-11 10:19:44 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 12 ms. Found 0 Redis repository interfaces.
+2026-04-11 10:19:45 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-04-11 10:19:45 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-8080"]
+2026-04-11 10:19:45 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-11 10:19:45 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.15]
+2026-04-11 10:19:45 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2530 ms
+2026-04-11 10:19:45 [main] INFO  org.hibernate.orm.jpa - HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-04-11 10:19:45 [main] INFO  org.hibernate.orm.core - HHH000001: Hibernate ORM core version 7.2.1.Final
+2026-04-11 10:19:46 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-04-11 10:19:46 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-04-11 10:19:46 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@32b1e906
+2026-04-11 10:19:46 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-04-11 10:19:46 [main] INFO  o.hibernate.orm.connections.pooling - HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/waimai?useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.20
+	Default catalog/schema: waimai/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-04-11 10:19:48 [main] INFO  org.hibernate.orm.core - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-04-11 10:19:48 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-04-11 10:19:48 [main] INFO  o.s.d.j.r.q.QueryEnhancerFactories - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-04-11 10:19:51 [main] WARN  o.s.b.j.a.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-04-11 10:19:51 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name inMemoryUserDetailsManager
+2026-04-11 10:19:52 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-11 10:19:52 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-8080"]
+2026-04-11 10:19:52 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/api'
+2026-04-11 10:19:52 [main] INFO  com.waimai.WaimaiApplication - Started WaimaiApplication in 10.519 seconds (process running for 12.704)
+2026-04-11 10:19:53 [RMI TCP Connection(3)-10.66.84.100] INFO  o.a.c.c.C.[.[localhost].[/api] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-11 10:19:53 [RMI TCP Connection(3)-10.66.84.100] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-11 10:19:53 [RMI TCP Connection(3)-10.66.84.100] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-04-11 10:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 10:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 10:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 10:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 10:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 10:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 10:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 10:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 10:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 10:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 11:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 11:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 12:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 12:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 13:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 13:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:25:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:30:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:35:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:40:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:45:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:50:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 14:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 14:55:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 15:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 15:00:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 15:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 15:05:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 15:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 15:10:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 15:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 15:15:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 15:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 开始执行自动确认收货定时任务（超时 2 小时）...
+2026-04-11 15:20:00 [scheduling-1] INFO  c.waimai.schedule.OrderScheduleTask - 没有需要自动确认收货的订单
+2026-04-11 15:24:21 [lettuce-nioEventLoop-4-1] INFO  i.l.core.protocol.CommandHandler - null Unexpected exception during request: java.net.SocketException: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:403)
+	at java.base/sun.nio.ch.SocketChannelImpl.implRead(SocketChannelImpl.java:435)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:493)
+	at io.netty.buffer.AdaptivePoolingAllocator$AdaptiveByteBuf.setBytes(AdaptivePoolingAllocator.java:1750)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1139)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:157)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-04-11 15:24:21 [lettuce-nioEventLoop-4-2] INFO  i.l.core.protocol.CommandHandler - null Unexpected exception during request: java.net.SocketException: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:403)
+	at java.base/sun.nio.ch.SocketChannelImpl.implRead(SocketChannelImpl.java:435)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:493)
+	at io.netty.buffer.AdaptivePoolingAllocator$AdaptiveByteBuf.setBytes(AdaptivePoolingAllocator.java:1750)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1139)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:350)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:157)
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe.handle(AbstractNioChannel.java:445)
+	at io.netty.channel.nio.NioIoHandler$DefaultNioRegistration.handle(NioIoHandler.java:388)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKey(NioIoHandler.java:596)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeysOptimized(NioIoHandler.java:571)
+	at io.netty.channel.nio.NioIoHandler.processSelectedKeys(NioIoHandler.java:512)
+	at io.netty.channel.nio.NioIoHandler.run(NioIoHandler.java:484)
+	at io.netty.channel.SingleThreadIoEventLoop.runIo(SingleThreadIoEventLoop.java:225)
+	at io.netty.channel.SingleThreadIoEventLoop.run(SingleThreadIoEventLoop.java:196)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$5.run(SingleThreadEventExecutor.java:1195)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1575)
+2026-04-11 15:24:21 [lettuce-eventExecutorLoop-1-3] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/127.0.0.1:6379
+2026-04-11 15:24:21 [lettuce-eventExecutorLoop-1-2] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/127.0.0.1:6379
+2026-04-11 15:24:21 [lettuce-nioEventLoop-4-4] WARN  i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection refused: getsockopt: localhost/127.0.0.1:6379
+2026-04-11 15:24:21 [lettuce-nioEventLoop-4-3] WARN  i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection refused: getsockopt: localhost/127.0.0.1:6379
+2026-04-11 15:24:30 [lettuce-eventExecutorLoop-1-11] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/<unresolved>:6379
+2026-04-11 15:24:30 [lettuce-nioEventLoop-4-11] WARN  i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection refused: getsockopt: localhost/127.0.0.1:6379
+2026-04-11 15:24:30 [lettuce-eventExecutorLoop-1-10] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/<unresolved>:6379
+2026-04-11 15:24:30 [lettuce-nioEventLoop-4-12] WARN  i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection refused: getsockopt: localhost/127.0.0.1:6379
+2026-04-11 15:24:39 [lettuce-eventExecutorLoop-1-12] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/<unresolved>:6379
+2026-04-11 15:24:39 [lettuce-eventExecutorLoop-1-13] INFO  i.l.core.protocol.ConnectionWatchdog - Reconnecting, last destination was localhost/<unresolved>:6379
+2026-04-11 15:24:39 [lettuce-nioEventLoop-4-13] WARN  i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection refused: getsockopt: localhost/127.0.0.1:6379
+2026-04-11 15:24:39 [lettuce-nioEventLoop-4-14] WARN  i.l.core.protocol.ConnectionWatchdog - Cannot reconnect to [localhost/<unresolved>:6379]: Connection refused: getsockopt: localhost/127.0.0.1:6379

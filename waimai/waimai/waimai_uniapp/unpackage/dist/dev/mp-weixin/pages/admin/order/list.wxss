@@ -1,0 +1,217 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.order-manage-container.data-v-51ff537d {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: #f5f5f5;
+}
+.header.data-v-51ff537d {
+  background-color: #fff;
+  padding: 20rpx 30rpx;
+}
+.header .search-bar.data-v-51ff537d {
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 36rpx;
+  padding: 0 24rpx;
+  height: 72rpx;
+}
+.header .search-bar .search-input.data-v-51ff537d {
+  flex: 1;
+  margin-left: 12rpx;
+  font-size: 28rpx;
+}
+.header .search-bar .clear-icon.data-v-51ff537d {
+  padding: 10rpx;
+  font-size: 32rpx;
+  color: #999;
+}
+.tabs.data-v-51ff537d {
+  display: flex;
+  background-color: #fff;
+  border-bottom: 1rpx solid #eee;
+}
+.tabs .tab-item.data-v-51ff537d {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24rpx 0;
+  position: relative;
+}
+.tabs .tab-item .tab-text.data-v-51ff537d {
+  font-size: 28rpx;
+  color: #666;
+}
+.tabs .tab-item.active .tab-text.data-v-51ff537d {
+  color: #ff6b6b;
+  font-weight: 500;
+}
+.tabs .tab-item.active .active-line.data-v-51ff537d {
+  position: absolute;
+  bottom: 0;
+  width: 40rpx;
+  height: 6rpx;
+  background-color: #ff6b6b;
+  border-radius: 3rpx;
+}
+.order-list.data-v-51ff537d {
+  flex: 1;
+  padding: 20rpx;
+  box-sizing: border-box;
+}
+.order-card.data-v-51ff537d {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+}
+.order-card .order-header.data-v-51ff537d {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 20rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+  margin-bottom: 20rpx;
+}
+.order-card .order-header .order-number.data-v-51ff537d {
+  font-size: 26rpx;
+  color: #999;
+}
+.order-card .order-header .order-status.data-v-51ff537d {
+  font-size: 26rpx;
+}
+.order-card .order-header .order-status.status-1.data-v-51ff537d {
+  color: #ff9800;
+}
+.order-card .order-header .order-status.status-2.data-v-51ff537d {
+  color: #2196f3;
+}
+.order-card .order-header .order-status.status-3.data-v-51ff537d {
+  color: #9c27b0;
+}
+.order-card .order-header .order-status.status-4.data-v-51ff537d {
+  color: #4caf50;
+}
+.order-card .order-header .order-status.status-5.data-v-51ff537d {
+  color: #9e9e9e;
+}
+.order-card .order-header .order-status.status-6.data-v-51ff537d {
+  color: #d32f2f;
+}
+.order-card .order-content .order-info .info-row.data-v-51ff537d {
+  display: flex;
+  margin-bottom: 12rpx;
+}
+.order-card .order-content .order-info .info-row .info-label.data-v-51ff537d {
+  width: 140rpx;
+  font-size: 26rpx;
+  color: #999;
+}
+.order-card .order-content .order-info .info-row .info-value.data-v-51ff537d {
+  flex: 1;
+  font-size: 26rpx;
+  color: #333;
+}
+.order-card .order-content .order-info .info-row .info-value.price.data-v-51ff537d {
+  color: #ff6b6b;
+  font-weight: 500;
+  font-size: 32rpx;
+}
+.order-card .order-content .order-items.data-v-51ff537d {
+  background-color: #fafafa;
+  padding: 16rpx;
+  border-radius: 8rpx;
+  margin-top: 16rpx;
+}
+.order-card .order-content .order-items .order-item.data-v-51ff537d {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8rpx;
+}
+.order-card .order-content .order-items .order-item.data-v-51ff537d:last-child {
+  margin-bottom: 0;
+}
+.order-card .order-content .order-items .order-item .item-name.data-v-51ff537d {
+  font-size: 24rpx;
+  color: #666;
+}
+.order-card .order-content .order-items .order-item .item-count.data-v-51ff537d {
+  font-size: 24rpx;
+  color: #999;
+}
+.order-card .order-footer.data-v-51ff537d {
+  margin-top: 24rpx;
+  padding-top: 24rpx;
+  border-top: 1rpx solid #f0f0f0;
+}
+.order-card .order-footer .actions.data-v-51ff537d {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20rpx;
+}
+.order-card .order-footer .actions .action-btn.data-v-51ff537d {
+  margin: 0;
+  height: 64rpx;
+  line-height: 64rpx;
+  padding: 0 32rpx;
+  font-size: 26rpx;
+  border-radius: 32rpx;
+}
+.order-card .order-footer .actions .action-btn.data-v-51ff537d::after {
+  border: none;
+}
+.order-card .order-footer .actions .action-btn.primary.data-v-51ff537d {
+  background-color: #ff6b6b;
+  color: #fff;
+}
+.order-card .order-footer .actions .action-btn.secondary.data-v-51ff537d {
+  background-color: #fff;
+  color: #666;
+  border: 1rpx solid #ddd;
+}
+.load-more.data-v-51ff537d {
+  text-align: center;
+  padding: 20rpx 0;
+}
+.load-more text.data-v-51ff537d {
+  font-size: 24rpx;
+  color: #999;
+}
+.empty-state.data-v-51ff537d {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 200rpx;
+}
+.empty-state .empty-text.data-v-51ff537d {
+  margin-top: 20rpx;
+  font-size: 28rpx;
+  color: #999;
+}

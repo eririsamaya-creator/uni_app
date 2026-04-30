@@ -1,0 +1,223 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.dish-detail-container.data-v-de90b20a {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 60px;
+}
+.loading-container.data-v-de90b20a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-size: 16px;
+  color: #666;
+}
+.dish-image.data-v-de90b20a {
+  height: 200px;
+}
+.dish-image__img.data-v-de90b20a {
+  width: 100%;
+  height: 100%;
+}
+.dish-info.data-v-de90b20a {
+  background-color: #fff;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+.dish-info__name.data-v-de90b20a {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+.dish-info__price.data-v-de90b20a {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #ff6b6b;
+  margin-bottom: 12px;
+}
+.dish-info__description.data-v-de90b20a {
+  display: block;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+.dish-flavors.data-v-de90b20a {
+  margin-bottom: 16px;
+}
+.dish-flavors__title.data-v-de90b20a {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 12px;
+  display: block;
+}
+.dish-flavors__chips.data-v-de90b20a {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.dish-flavors__chip.data-v-de90b20a {
+  padding: 6px 12px;
+  background-color: #f0f0f0;
+  border-radius: 16px;
+  font-size: 12px;
+  color: #333;
+}
+.setmeal-dishes__title.data-v-de90b20a {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 12px;
+}
+.setmeal-dishes__list.data-v-de90b20a {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.setmeal-dishes__item.data-v-de90b20a {
+  display: flex;
+  align-items: center;
+  padding: 8px 0;
+  border-top: 1px solid #f0f0f0;
+}
+.setmeal-dishes__item-image.data-v-de90b20a {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  margin-right: 12px;
+}
+.setmeal-dishes__item-name.data-v-de90b20a {
+  flex: 1;
+  font-size: 14px;
+  color: #333;
+}
+.setmeal-dishes__item-price.data-v-de90b20a {
+  font-size: 14px;
+  color: #666;
+}
+.dish-action.data-v-de90b20a {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  padding: 0 16px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+}
+.dish-action__cart.data-v-de90b20a {
+  position: relative;
+  margin-right: 16px;
+}
+.dish-action__cart-badge.data-v-de90b20a {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  min-width: 16px;
+  height: 16px;
+  background-color: #ff6b6b;
+  color: #fff;
+  font-size: 10px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 4px;
+}
+.dish-action__quantity.data-v-de90b20a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: 16px;
+}
+.dish-action__quantity-text.data-v-de90b20a {
+  font-size: 14px;
+  color: #333;
+}
+.dish-action__add.data-v-de90b20a {
+  flex: 1;
+  height: 36px;
+  background-color: #ffd93d;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 12px;
+}
+.dish-action__add-text.data-v-de90b20a {
+  font-size: 14px;
+  color: #333;
+  font-weight: 600;
+}
+.dish-action__buy.data-v-de90b20a {
+  width: 100px;
+  height: 36px;
+  background-color: #ff6b6b;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.dish-action__buy-text.data-v-de90b20a {
+  font-size: 14px;
+  color: #fff;
+  font-weight: 600;
+}
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+/* 全局样式 */
+page {
+  background-color: #f5f5f5;
+}

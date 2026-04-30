@@ -1,0 +1,52 @@
+
+.page.data-v-d8f6912c {
+  min-height: 100vh;
+  padding: 32rpx;
+  background: #f5f5f5;
+}
+.title.data-v-d8f6912c {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #333;
+}
+.sub.data-v-d8f6912c {
+  display: block;
+  margin-top: 12rpx;
+  font-size: 24rpx;
+  color: #999;
+}
+.quick-actions.data-v-d8f6912c {
+  margin-top: 20rpx;
+}
+.quick-btn.data-v-d8f6912c {
+  height: 72rpx;
+  line-height: 72rpx;
+  border-radius: 999rpx;
+  background: #1677ff;
+  color: #fff;
+  font-size: 28rpx;
+}
+.grid.data-v-d8f6912c {
+  margin-top: 40rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+.card.data-v-d8f6912c {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 28rpx;
+  box-shadow: 0 2rpx 12rpx rgba(0, 0, 0, 0.06);
+}
+.card-t.data-v-d8f6912c {
+  display: block;
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+.card-d.data-v-d8f6912c {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 26rpx;
+  color: #888;
+}

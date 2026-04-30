@@ -1,0 +1,31 @@
+
+.page.data-v-fc284b04 { min-height: 100vh; background: #f5f5f5; padding: 20rpx;
+}
+.bar.data-v-fc284b04 { margin-bottom: 14rpx;
+}
+.search.data-v-fc284b04 { background: #fff; border-radius: 12rpx; padding: 16rpx 18rpx; font-size: 26rpx;
+}
+.card.data-v-fc284b04 { background: #fff; border-radius: 12rpx; padding: 18rpx; margin-bottom: 14rpx;
+}
+.cover.data-v-fc284b04 { width: 100%; height: 220rpx; border-radius: 10rpx; background: #eee; margin-bottom: 10rpx;
+}
+.title.data-v-fc284b04 { display: block; font-size: 30rpx; font-weight: 700; color: #333;
+}
+.meta.data-v-fc284b04 { display: block; margin-top: 6rpx; font-size: 24rpx; color: #666;
+}
+.sec.data-v-fc284b04 { margin-top: 12rpx; padding-top: 12rpx; border-top: 1rpx solid #f0f0f0;
+}
+.sec-t.data-v-fc284b04 { display: block; font-size: 24rpx; color: #999; margin-bottom: 8rpx;
+}
+.line.data-v-fc284b04 { display: flex; align-items: center; gap: 10rpx; margin-top: 8rpx;
+}
+.nm.data-v-fc284b04 { flex: 1; font-size: 26rpx; color: #333;
+}
+.nm.link.data-v-fc284b04 { color: #1677ff; text-decoration: underline;
+}
+.st.data-v-fc284b04 { font-size: 24rpx; color: #888;
+}
+.btn.no.data-v-fc284b04 { background: #fff; color: #ff4d4f; border: 1rpx solid #ffccc7;
+}
+.empty.data-v-fc284b04 { text-align: center; color: #999; margin-top: 80rpx;
+}

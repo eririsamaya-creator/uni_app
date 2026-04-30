@@ -1,0 +1,276 @@
+/**
+ * 这里是uni-app内置的常用样式变量
+ *
+ * uni-app 官方扩展插件及插件市场（https://ext.dcloud.net.cn）上很多三方插件均使用了这些样式变量
+ * 如果你是插件开发者，建议你使用scss预处理，并在插件代码中直接使用这些变量（无需 import 这个文件），方便用户通过搭积木的方式开发整体风格一致的App
+ *
+ */
+/**
+ * 如果你是App开发者（插件使用者），你可以通过修改这些变量来定制自己的插件主题，实现自定义主题功能
+ *
+ * 如果你的项目同样使用了scss预处理，你也可以直接在你的 scss 代码中使用如下变量，同时无需 import 这个文件
+ */
+/* 颜色变量 */
+/* 行为相关颜色 */
+/* 文字基本颜色 */
+/* 背景颜色 */
+/* 边框颜色 */
+/* 尺寸变量 */
+/* 文字尺寸 */
+/* 图片尺寸 */
+/* Border Radius */
+/* 水平间距 */
+/* 垂直间距 */
+/* 透明度 */
+/* 文章场景相关 */
+.index-container.data-v-1cf27b2a {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 60px;
+}
+.recommend-section.data-v-1cf27b2a {
+  background-color: #fff;
+  margin-bottom: 20rpx;
+  padding: 32rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+.recommend-section .recommend-header.data-v-1cf27b2a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24rpx;
+}
+.recommend-section .recommend-header .recommend-title.data-v-1cf27b2a {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+}
+.recommend-section .recommend-header .recommend-more.data-v-1cf27b2a {
+  display: flex;
+  align-items: center;
+}
+.recommend-section .recommend-header .recommend-more .recommend-more-text.data-v-1cf27b2a {
+  font-size: 24rpx;
+  color: #ff6b6b;
+  margin-right: 8rpx;
+}
+.recommend-section .recommend-content.data-v-1cf27b2a {
+  display: flex;
+  gap: 20rpx;
+  align-items: stretch;
+}
+.recommend-section .recommend-content .recommend-dish-item.data-v-1cf27b2a {
+  flex: 1;
+  background-color: #f9f9f9;
+  border-radius: 16rpx;
+  padding: 20rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.recommend-section .recommend-content .recommend-dish-item .recommend-dish-image.data-v-1cf27b2a {
+  width: 100%;
+  height: 200rpx;
+  border-radius: 12rpx;
+  margin-bottom: 12rpx;
+  object-fit: cover;
+}
+.recommend-section .recommend-content .recommend-dish-item .recommend-dish-name.data-v-1cf27b2a {
+  font-size: 26rpx;
+  color: #333;
+  margin-bottom: 8rpx;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+}
+.recommend-section .recommend-content .recommend-dish-item .recommend-dish-price.data-v-1cf27b2a {
+  font-size: 28rpx;
+  color: #ff6b6b;
+  font-weight: 600;
+}
+.recommend-section .recommend-content .recommend-more-btn.data-v-1cf27b2a {
+  width: 160rpx;
+  background-color: #fff5f5;
+  border-radius: 16rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20rpx;
+}
+.recommend-section .recommend-content .recommend-more-btn .recommend-more-btn-text.data-v-1cf27b2a {
+  font-size: 24rpx;
+  color: #ff6b6b;
+  margin-top: 12rpx;
+  text-align: center;
+}
+.recommend-section .recommend-content .no-data-text.data-v-1cf27b2a {
+  font-size: 26rpx;
+  color: #999;
+  text-align: center;
+  padding: 40rpx 0;
+}
+.search-bar.data-v-1cf27b2a {
+  padding: 12px 16px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.search-bar__input.data-v-1cf27b2a {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  height: 36px;
+  background-color: #f0f0f0;
+  border-radius: 36rpx;
+  padding: 0 24rpx;
+}
+.search-bar__input .search-input.data-v-1cf27b2a {
+  flex: 1;
+  font-size: 28rpx;
+  color: #333;
+  margin-left: 16rpx;
+}
+.search-bar .search-clear.data-v-1cf27b2a {
+  font-size: 32rpx;
+  color: #999;
+  margin-left: 16rpx;
+  padding: 8rpx;
+}
+.quick-nav.data-v-1cf27b2a {
+  display: flex;
+  background-color: #fff;
+  padding: 24rpx 0;
+  margin-bottom: 16rpx;
+}
+.merchants-list.data-v-1cf27b2a {
+  padding: 0 32rpx 32rpx;
+}
+.merchant-item.data-v-1cf27b2a {
+  background-color: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 2rpx 10rpx rgba(0, 0, 0, 0.05);
+}
+.merchant-header.data-v-1cf27b2a {
+  margin-bottom: 24rpx;
+  padding-bottom: 16rpx;
+  border-bottom: 1rpx solid #f0f0f0;
+  display: flex;
+  align-items: center;
+}
+.merchant-logo.data-v-1cf27b2a {
+  width: 28rpx;
+  height: 28rpx;
+  border-radius: 4rpx;
+  margin-right: 12rpx;
+  object-fit: cover;
+}
+.merchant-name.data-v-1cf27b2a {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333;
+}
+.merchant-dishes.data-v-1cf27b2a {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10rpx;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 8rpx;
+  margin-bottom: 16rpx;
+}
+
+/* 进店图标容器 */
+.enter-shop-container.data-v-1cf27b2a {
+  display: flex;
+  justify-content: center;
+  padding: 0 8rpx;
+}
+
+/* 进店图标 */
+.enter-shop-item.data-v-1cf27b2a {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1rpx solid #e0e0e0;
+  border-radius: 8rpx;
+  background-color: #f9f9f9;
+  cursor: pointer;
+  padding: 20rpx 0;
+}
+.enter-shop-item.data-v-1cf27b2a:hover {
+  background-color: #f0f0f0;
+}
+.enter-shop-text.data-v-1cf27b2a {
+  font-size: 20rpx;
+  color: #666;
+  margin-top: 8rpx;
+}
+.dish-item.data-v-1cf27b2a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.dish-image.data-v-1cf27b2a {
+  width: 100%;
+  max-height: 120rpx;
+  object-fit: cover;
+  border-radius: 8rpx;
+  margin-bottom: 4rpx;
+}
+.dish-name.data-v-1cf27b2a {
+  font-size: 18rpx;
+  color: #333;
+  margin-bottom: 2rpx;
+  text-align: center;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  line-clamp: 1;
+  -webkit-line-clamp: 1;
+  -webkit-box-orient: vertical;
+  width: 100%;
+}
+.dish-price.data-v-1cf27b2a {
+  font-size: 20rpx;
+  font-weight: 600;
+  color: #ff6b6b;
+}
+.enter-shop-item.data-v-1cf27b2a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border: 1rpx solid #e0e0e0;
+  border-radius: 8rpx;
+  background-color: #f9f9f9;
+  cursor: pointer;
+}
+.enter-shop-item.data-v-1cf27b2a:hover {
+  background-color: #f0f0f0;
+}
+.enter-shop-text.data-v-1cf27b2a {
+  font-size: 20rpx;
+  color: #666;
+  margin-top: 8rpx;
+}
+.empty-merchants.data-v-1cf27b2a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 80vh;
+}
+.empty-merchants .empty-text.data-v-1cf27b2a {
+  font-size: 32rpx;
+  color: #999;
+  margin: 40rpx 0;
+}
